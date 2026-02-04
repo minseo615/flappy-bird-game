@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Flappy Bird Game</title>
+    <style>
+        body { background: #222; color: #fff; text-align: center; }
+        canvas { background: #87ceeb; display: block; margin: 30px auto; border: 2px solid #fff; }
+        #startBtn { padding: 10px 30px; font-size: 1.2em; margin-top: 20px; cursor: pointer; }
+        .speed-btns { margin: 10px; }
+        .speed-btns button { padding: 7px 18px; margin: 0 5px; font-size: 1em; cursor: pointer; }
+        #ranking { margin-top: 20px; color: #ff0; }
+    </style>
+</head>
+<body>
+    <h1>Flappy Bird 게임</h1>
+    <div class="speed-btns">
+        <button id="easyBtn">Easy</button>
+        <button id="normalBtn">Normal</button>
+        <button id="hardBtn">Hard</button>
+        <button id="hellBtn">Hell</button>
+    </div>
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+    <p>스페이스바 또는 클릭으로 조작하세요. 점수: <span id="score">0</span></p>
+    <button id="startBtn">시작</button>
+    <div id="ranking">
+        <h3>점수 랭킹 Top 5</h3>
+        <ol id="rankingList"></ol>
+    </div>
+    <script src="flappy.js"></script>
+</body>
+</html>
