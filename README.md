@@ -25,6 +25,16 @@
    ```
 3. 브라우저에서 `http://localhost:8000` 접속
 
+## GitHub Pages로 배포하는 방법
+1. 저장소에 `index.html`이 있는지 확인합니다.
+2. GitHub 저장소의 Settings > Pages 메뉴로 이동합니다.
+3. "Branch"에서 `main`(혹은 `master`) 브랜치와 `/ (root)` 디렉토리를 선택합니다.
+4. 저장하면, 잠시 후 아래와 같은 주소로 접속할 수 있습니다:
+   
+   `https://minseo615.github.io/flappy-bird-game/`
+
+> 변경사항을 push할 때마다 페이지가 자동으로 최신 상태로 반영됩니다.
+
 ---
 
 본 프로젝트는 AI와 자동화 도구를 활용한 예시 프로젝트입니다.
